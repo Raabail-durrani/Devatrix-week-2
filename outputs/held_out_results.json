@@ -1,0 +1,307 @@
+[
+  {
+    "id": "H1",
+    "question": "When is the fall add date?",
+    "type": "supported",
+    "expected_sources": [
+      "CAL"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.224,
+    "refused": false,
+    "answer": "The fall Add Date is Friday 9 October [CAL-1].",
+    "cited_chunk_ids": [
+      "CAL-1"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.224
+      },
+      {
+        "chunk_id": "CAL-3",
+        "score": 0.199
+      },
+      {
+        "chunk_id": "CAL-2",
+        "score": 0.158
+      }
+    ]
+  },
+  {
+    "id": "H2",
+    "question": "Who should students meet on or before Registration Day?",
+    "type": "supported",
+    "expected_sources": [
+      "REG"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.442,
+    "refused": false,
+    "answer": "Students should meet their advisor on or before Registration Day [REG-1] [REG-2].",
+    "cited_chunk_ids": [
+      "REG-1",
+      "REG-2"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "REG-1",
+        "score": 0.442
+      },
+      {
+        "chunk_id": "REG-2",
+        "score": 0.394
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.2
+      }
+    ]
+  },
+  {
+    "id": "H3",
+    "question": "When does spring break start?",
+    "type": "supported",
+    "expected_sources": [
+      "CAL",
+      "KEY"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.249,
+    "refused": false,
+    "answer": "Spring break starts on Monday 22 March [CAL-2] [CAL-3].",
+    "cited_chunk_ids": [
+      "CAL-2",
+      "CAL-3"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "CAL-2",
+        "score": 0.249
+      },
+      {
+        "chunk_id": "KEY-1",
+        "score": 0.172
+      },
+      {
+        "chunk_id": "CAL-3",
+        "score": 0.129
+      }
+    ]
+  },
+  {
+    "id": "H4",
+    "question": "How much late fee do I pay if I miss the spring registration deadline?",
+    "type": "supported",
+    "expected_sources": [
+      "CAL"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.416,
+    "refused": false,
+    "answer": "If you miss the spring registration deadline, you must pay a $50 late fee [CAL-2].",
+    "cited_chunk_ids": [
+      "CAL-2"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "CAL-2",
+        "score": 0.416
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.386
+      },
+      {
+        "chunk_id": "REG-1",
+        "score": 0.089
+      }
+    ]
+  },
+  {
+    "id": "H5",
+    "question": "When is MLK Day?",
+    "type": "supported",
+    "expected_sources": [
+      "KEY"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.242,
+    "refused": false,
+    "answer": "MLK Day is on Monday 18 January [KEY-1] [KEY-2].",
+    "cited_chunk_ids": [
+      "KEY-1",
+      "KEY-2"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "KEY-1",
+        "score": 0.242
+      },
+      {
+        "chunk_id": "KEY-2",
+        "score": 0.197
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.077
+      }
+    ]
+  },
+  {
+    "id": "H6",
+    "question": "What happens if a student has outstanding obligations?",
+    "type": "supported",
+    "expected_sources": [
+      "REG"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.367,
+    "refused": false,
+    "answer": "In case of outstanding obligations, MIT may stop a student from registering [REG-1].",
+    "cited_chunk_ids": [
+      "REG-1"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "REG-1",
+        "score": 0.367
+      },
+      {
+        "chunk_id": "REG-2",
+        "score": 0.298
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "H7",
+    "question": "When do spring classes begin?",
+    "type": "supported",
+    "expected_sources": [
+      "CAL",
+      "KEY"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.233,
+    "refused": false,
+    "answer": "Spring classes begin on Monday 1 February [KEY-2], [CAL-2].",
+    "cited_chunk_ids": [
+      "KEY-2",
+      "CAL-2"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "KEY-2",
+        "score": 0.233
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.214
+      },
+      {
+        "chunk_id": "CAL-2",
+        "score": 0.166
+      }
+    ]
+  },
+  {
+    "id": "H8",
+    "question": "When are Commencement activities held?",
+    "type": "supported",
+    "expected_sources": [
+      "KEY"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.16,
+    "refused": false,
+    "answer": "Commencement activities run from 26 to 28 May [KEY-2].",
+    "cited_chunk_ids": [
+      "KEY-2"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "KEY-2",
+        "score": 0.16
+      },
+      {
+        "chunk_id": "CAL-3",
+        "score": 0.102
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.057
+      }
+    ]
+  },
+  {
+    "id": "H9",
+    "question": "How can I apply for a scholarship?",
+    "type": "unsupported",
+    "expected_sources": [],
+    "expected_in_top3": null,
+    "top_score": 0.0,
+    "refused": true,
+    "answer": "I do not have this information in the documents I can search, so I cannot answer that.",
+    "cited_chunk_ids": [],
+    "citations_from_retrieved": false,
+    "top_chunks": [
+      {
+        "chunk_id": "REG-1",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "REG-2",
+        "score": 0.0
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.0
+      }
+    ]
+  },
+  {
+    "id": "H10",
+    "question": "When do final exams start?",
+    "type": "ambiguous",
+    "expected_sources": [
+      "CAL",
+      "KEY"
+    ],
+    "expected_in_top3": true,
+    "top_score": 0.233,
+    "refused": false,
+    "answer": "Based on the provided passages, the start dates for final exams depend on the term:\n\n* **Fall 2026:** Final exams start on Monday 14 December [CAL-1] (or 14 December [KEY-1]).\n* **Spring:** Final exams start on Friday 14 May [CAL-3].",
+    "cited_chunk_ids": [
+      "CAL-1",
+      "KEY-1",
+      "CAL-3"
+    ],
+    "citations_from_retrieved": true,
+    "top_chunks": [
+      {
+        "chunk_id": "CAL-3",
+        "score": 0.233
+      },
+      {
+        "chunk_id": "CAL-1",
+        "score": 0.131
+      },
+      {
+        "chunk_id": "KEY-1",
+        "score": 0.062
+      }
+    ]
+  }
+]

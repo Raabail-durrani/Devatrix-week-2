@@ -1,0 +1,474 @@
+{
+  "100": {
+    "chunk_count": 7,
+    "expected_in_top3": "9/9",
+    "rows": [
+      {
+        "id": "D1",
+        "question": "When do fall classes begin?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL",
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.199
+          },
+          {
+            "chunk_id": "KEY-2",
+            "score": 0.137
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.115
+          }
+        ]
+      },
+      {
+        "id": "D2",
+        "question": "How do I resolve a registration hold?",
+        "type": "supported",
+        "expected_sources": [
+          "REG"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "REG-1",
+            "score": 0.381
+          },
+          {
+            "chunk_id": "REG-2",
+            "score": 0.154
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.111
+          }
+        ]
+      },
+      {
+        "id": "D3",
+        "question": "What is the spring drop date?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-3",
+            "score": 0.289
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.246
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.176
+          }
+        ]
+      },
+      {
+        "id": "D4",
+        "question": "When is Thanksgiving break?",
+        "type": "supported",
+        "expected_sources": [
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.152
+          },
+          {
+            "chunk_id": "CAL-3",
+            "score": 0.078
+          },
+          {
+            "chunk_id": "KEY-2",
+            "score": 0.042
+          }
+        ]
+      },
+      {
+        "id": "D5",
+        "question": "How much is the late fee after 11 January?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.437
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.195
+          },
+          {
+            "chunk_id": "KEY-2",
+            "score": 0.131
+          }
+        ]
+      },
+      {
+        "id": "D6",
+        "question": "When does IAP end?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL",
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.155
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.066
+          },
+          {
+            "chunk_id": "REG-1",
+            "score": 0.035
+          }
+        ]
+      },
+      {
+        "id": "D7",
+        "question": "What are the two steps of registration at MIT?",
+        "type": "supported",
+        "expected_sources": [
+          "REG"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "REG-1",
+            "score": 0.342
+          },
+          {
+            "chunk_id": "REG-2",
+            "score": 0.249
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.089
+          }
+        ]
+      },
+      {
+        "id": "D8",
+        "question": "When is Presidents' Day?",
+        "type": "supported",
+        "expected_sources": [
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "KEY-2",
+            "score": 0.206
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.125
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.066
+          }
+        ]
+      },
+      {
+        "id": "D9",
+        "question": "What are the library opening hours?",
+        "type": "unsupported",
+        "expected_sources": [],
+        "expected_in_top3": null,
+        "top_chunks": [
+          {
+            "chunk_id": "REG-1",
+            "score": 0.0
+          },
+          {
+            "chunk_id": "REG-2",
+            "score": 0.0
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": "D10",
+        "question": "When is the registration deadline?",
+        "type": "ambiguous",
+        "expected_sources": [
+          "CAL"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.326
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.277
+          },
+          {
+            "chunk_id": "REG-2",
+            "score": 0.179
+          }
+        ]
+      }
+    ]
+  },
+  "200": {
+    "chunk_count": 4,
+    "expected_in_top3": "9/9",
+    "rows": [
+      {
+        "id": "D1",
+        "question": "When do fall classes begin?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL",
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.171
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.15
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.109
+          }
+        ]
+      },
+      {
+        "id": "D2",
+        "question": "How do I resolve a registration hold?",
+        "type": "supported",
+        "expected_sources": [
+          "REG"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "REG-1",
+            "score": 0.437
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.14
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.053
+          }
+        ]
+      },
+      {
+        "id": "D3",
+        "question": "What is the spring drop date?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.326
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.31
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.073
+          }
+        ]
+      },
+      {
+        "id": "D4",
+        "question": "When is Thanksgiving break?",
+        "type": "supported",
+        "expected_sources": [
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.136
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.033
+          },
+          {
+            "chunk_id": "REG-1",
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": "D5",
+        "question": "How much is the late fee after 11 January?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.394
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.118
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.075
+          }
+        ]
+      },
+      {
+        "id": "D6",
+        "question": "When does IAP end?",
+        "type": "supported",
+        "expected_sources": [
+          "CAL",
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.104
+          },
+          {
+            "chunk_id": "REG-1",
+            "score": 0.037
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.026
+          }
+        ]
+      },
+      {
+        "id": "D7",
+        "question": "What are the two steps of registration at MIT?",
+        "type": "supported",
+        "expected_sources": [
+          "REG"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "REG-1",
+            "score": 0.403
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.107
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.04
+          }
+        ]
+      },
+      {
+        "id": "D8",
+        "question": "When is Presidents' Day?",
+        "type": "supported",
+        "expected_sources": [
+          "KEY"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.235
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.077
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.065
+          }
+        ]
+      },
+      {
+        "id": "D9",
+        "question": "What are the library opening hours?",
+        "type": "unsupported",
+        "expected_sources": [],
+        "expected_in_top3": null,
+        "top_chunks": [
+          {
+            "chunk_id": "REG-1",
+            "score": 0.0
+          },
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.0
+          },
+          {
+            "chunk_id": "CAL-2",
+            "score": 0.0
+          }
+        ]
+      },
+      {
+        "id": "D10",
+        "question": "When is the registration deadline?",
+        "type": "ambiguous",
+        "expected_sources": [
+          "CAL"
+        ],
+        "expected_in_top3": true,
+        "top_chunks": [
+          {
+            "chunk_id": "CAL-1",
+            "score": 0.311
+          },
+          {
+            "chunk_id": "REG-1",
+            "score": 0.257
+          },
+          {
+            "chunk_id": "KEY-1",
+            "score": 0.053
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "development": [
+    {"id": "D1", "question": "When do fall classes begin?", "expected_sources": ["CAL", "KEY"], "type": "supported"},
+    {"id": "D2", "question": "How do I resolve a registration hold?", "expected_sources": ["REG"], "type": "supported"},
+    {"id": "D3", "question": "What is the spring drop date?", "expected_sources": ["CAL"], "type": "supported"},
+    {"id": "D4", "question": "When is Thanksgiving break?", "expected_sources": ["KEY"], "type": "supported"},
+    {"id": "D5", "question": "How much is the late fee after 11 January?", "expected_sources": ["CAL"], "type": "supported"},
+    {"id": "D6", "question": "When does IAP end?", "expected_sources": ["CAL", "KEY"], "type": "supported"},
+    {"id": "D7", "question": "What are the two steps of registration at MIT?", "expected_sources": ["REG"], "type": "supported"},
+    {"id": "D8", "question": "When is Presidents' Day?", "expected_sources": ["KEY"], "type": "supported"},
+    {"id": "D9", "question": "What are the library opening hours?", "expected_sources": [], "type": "unsupported"},
+    {"id": "D10", "question": "When is the registration deadline?", "expected_sources": ["CAL"], "type": "ambiguous"}
+  ],
+  "held_out": [
+    {"id": "H1", "question": "When is the fall add date?", "expected_sources": ["CAL"], "type": "supported"},
+    {"id": "H2", "question": "Who should students meet on or before Registration Day?", "expected_sources": ["REG"], "type": "supported"},
+    {"id": "H3", "question": "When does spring break start?", "expected_sources": ["CAL", "KEY"], "type": "supported"},
+    {"id": "H4", "question": "How much late fee do I pay if I miss the spring registration deadline?", "expected_sources": ["CAL"], "type": "supported"},
+    {"id": "H5", "question": "When is MLK Day?", "expected_sources": ["KEY"], "type": "supported"},
+    {"id": "H6", "question": "What happens if a student has outstanding obligations?", "expected_sources": ["REG"], "type": "supported"},
+    {"id": "H7", "question": "When do spring classes begin?", "expected_sources": ["CAL", "KEY"], "type": "supported"},
+    {"id": "H8", "question": "When are Commencement activities held?", "expected_sources": ["KEY"], "type": "supported"},
+    {"id": "H9", "question": "How can I apply for a scholarship?", "expected_sources": [], "type": "unsupported"},
+    {"id": "H10", "question": "When do final exams start?", "expected_sources": ["CAL", "KEY"], "type": "ambiguous"}
+  ]
+}
